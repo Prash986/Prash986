@@ -1,64 +1,35 @@
 ---
-layout: archive
-title: "CV"
+title: "Curriculum Vitae"
+layout: single
 permalink: /cv/
 author_profile: true
-redirect_from:
-  - /resume
 ---
 
-{% include base_path %}
+<a class="btn btn--primary" href="{{ '/files/Prashik-Manwatkar-CV.pdf' | relative_url }}" download>Download CV (PDF, 2 pages)</a>
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+I’m a chemical and environmental engineer with experience in process development, analytical chemistry, and industrial pollution control. My work has ranged from measuring PFAS in sediment to testing a pilot-scale scrubber at a power plant.
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+## Education
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+- **Ph.D. in Environmental Engineering** — Cornell University, 2026
+- **M.S. in Environmental Engineering** — Illinois Institute of Technology, 2022
+- **B.E. in Chemical Engineering** — Shri Guru Gobind Singhji Institute of Engineering, 2015
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+## Selected Experience
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+- **Texas Commission on Environmental Quality** — Natural Resource Specialist, 2026–present
+- **Cornell University** — Graduate Research Assistant, 2023–2026
+- **Volvo Group North America** — Quality and Environmental Intern, 2021–2022, then VPS Quality and Environmental Engineer, 2022–2023
+- **Illinois Institute of Technology** — Research Assistant, summers 2021 and 2022
+- **CSIR–NEERI** — Project Scholar, Air Pollution Control Division, 2015–2019
+
+## Technical Skills
+
+- **Process engineering** — Reactor operation, gas separation, pilot testing, and equipment troubleshooting
+- **Laboratory analysis** — LC-MS/MS, ICP-OES, FTIR, NMR, XRD, calorimetry, and method development
+- **Modeling and data analysis** — Python, R, Aspen, CAPSIM, AERMOD, and Power BI
+
+[Experience]({{ '/experience/' | relative_url }}) ·
+[Research]({{ '/research/' | relative_url }}) ·
+[Publications]({{ '/publications/' | relative_url }}) ·
+[Awards]({{ '/awards/' | relative_url }})
