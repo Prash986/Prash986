@@ -2,7 +2,7 @@
 ---
 title: "Publications"
 layout: single
-permalink: /publications/
+permalink: /research-publications/
 author_profile: true
 ---
 
