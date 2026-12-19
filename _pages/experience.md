@@ -370,6 +370,6 @@ I am particularly interested in opportunities where I can combine my scientific 
 I enjoy working in environments that encourage experimentation, independent thinking, continuous learning, and collaboration. I welcome opportunities to contribute to research and development, chemical process engineering, laboratory operations, manufacturing, environmental engineering, and emerging technology development.
 
 [Explore My Research]({{ '/research/' | relative_url }}) |
-[View Publications]({{ '/publications/' | relative_url }}) |
+[View Publications]({{ '/papers/' | relative_url }}) |
 [View My CV]({{ '/cv/' | relative_url }}) |
 [Contact Me]({{ '/contact/' | relative_url }})
