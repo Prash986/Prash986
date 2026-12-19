@@ -15,7 +15,7 @@ title_separator : "-"
 name            : &name "Prashik Manwatkar"
 description     : &description "Environmental Engineer and Research Scientist specializing in carbon capture, mineralization, PFAS remediation, electrochemistry, and industrial emissions control."
 url             : "https://prash986.github.io"
-baseurl         : ""
+baseurl         : "/Prash986"
 repository      : "Prash986/Prash986.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
