@@ -188,6 +188,6 @@ My areas of interest include:
 I would be happy to connect with universities, research institutions, industrial organizations, and professional societies interested in technical discussions, research presentations, collaborative projects, and knowledge exchange.
 
 [Explore My Research]({{ '/research/' | relative_url }}) |
-[View Publications]({{ '/publications/' | relative_url }}) |
+[View Publications]({{ '/papers/' | relative_url }}) |
 [View Awards]({{ '/awards/' | relative_url }}) |
 [Contact Me]({{ '/contact/' | relative_url }})
