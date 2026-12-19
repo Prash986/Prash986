@@ -31,5 +31,5 @@ I’m a chemical and environmental engineer with experience in process developme
 
 [Experience]({{ '/experience/' | relative_url }}) ·
 [Research]({{ '/research/' | relative_url }}) ·
-[Publications]({{ '/publications/' | relative_url }}) ·
+[View Publications]({{ '/papers/' | relative_url }}) ·
 [Awards]({{ '/awards/' | relative_url }})
