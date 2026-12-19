@@ -121,3 +121,4 @@ At Volvo Group North America and the Texas Commission on Environmental Quality (
 I am driven by opportunities to solve challenging scientific, engineering, and environmental problems. I enjoy working in multidisciplinary teams, learning new technologies, conducting hands-on experiments, and developing solutions that deliver measurable improvements.
 
 I welcome opportunities in research and development, process engineering, analytical laboratories, environmental engineering, technology commercialization, and industrial operations. I am particularly enthusiastic about contributing to organizations where I can combine scientific curiosity, experimental expertise, and engineering judgment to develop practical solutions and bring new technologies from concept to implementation.
+
