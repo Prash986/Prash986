@@ -395,6 +395,6 @@ I welcome opportunities to collaborate with academic institutions, national labo
 
 My interests extend across chemical engineering, environmental engineering, analytical sciences, materials development, manufacturing, energy, and industrial sustainability.
 
-[View Publications]({{ '/publications/' | relative_url }}) |
+[View Publications]({{ '/papers/' | relative_url }}) |
 [Professional Experience]({{ '/experience/' | relative_url }}) |
 [Contact Me]({{ '/contact/' | relative_url }})
