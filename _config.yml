@@ -7,7 +7,6 @@
 # server process.
 
 # Basic Site Settings
-# Basic Site Settings
 locale          : "en-US"
 site_theme      : "default"
 title           : "Prashik Manwatkar, Ph.D."
@@ -16,7 +15,7 @@ name            : &name "Prashik Manwatkar"
 description     : &description "Environmental Engineer and Research Scientist specializing in carbon capture, mineralization, PFAS remediation, electrochemistry, and industrial emissions control."
 url             : "https://prash986.github.io"
 baseurl         : "/Prash986"
-repository      : "Prash986/Prash986.github.io"
+repository      : "Prash986/Prash986"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
