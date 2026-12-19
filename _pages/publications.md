@@ -1,4 +1,4 @@
-[Uploading publications.md…]()
+
 ---
 title: "Publications"
 layout: single
