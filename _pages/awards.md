@@ -202,5 +202,5 @@ I look forward to contributing to multidisciplinary teams working on emerging te
 
 [Explore My Research]({{ '/research/' | relative_url }}) |
 [Professional Experience]({{ '/experience/' | relative_url }}) |
-[View Publications]({{ '/publications/' | relative_url }}) |
+[View Publications]({{ '/papers/' | relative_url }}) |
 [Contact Me]({{ '/contact/' | relative_url }})
