@@ -1,56 +1,123 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: "About Me"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
+## Welcome!
 
- You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
+## Welcome!
 
-A data-driven personal website
-======
-Like many other Jekyll-based GitHub Pages templates, Academic Pages makes you separate the website's content from its form. The content & metadata of your website are in structured Markdown files, while various other files constitute the theme, specifying how to transform that content & metadata into HTML pages. You keep these various Markdown (.md), YAML (.yml), HTML, and CSS files in a public GitHub repository. Each time you commit and push an update to the repository, the [GitHub pages](https://pages.github.com/) service creates static HTML pages based on these files, which are hosted on GitHub's servers free of charge.
+I am **Prashik Manwatkar, Ph.D.**, an environmental engineer and research scientist with a background in chemical engineering and experience spanning academic research, industrial process development, analytical laboratories, manufacturing, and environmental regulation.
 
-Many of the features of dynamic content management systems (like Wordpress) can be achieved in this fashion, using a fraction of the computational resources and with far less vulnerability to hacking and DDoSing. You can also modify the theme to your heart's content without touching the content of your site. If you get to a point where you've broken something in Jekyll/HTML/CSS beyond repair, your Markdown files describing your talks, publications, etc. are safe. You can rollback the changes or even delete the repository and start over - just be sure to save the Markdown files! You can also write scripts that process the structured data on the site, such as [this one](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb) that analyzes metadata in pages about talks to display [a map of every location you've given a talk](https://academicpages.github.io/talkmap.html).
+I earned my Ph.D. in Environmental Engineering from Cornell University, where I investigated chemical processes for carbon capture, mineralization, and industrial resource recovery. My broader experience includes experimental research, analytical method development, materials characterization, electrochemistry, process optimization, pilot-scale technology development, and environmental remediation.
 
-For those users that need more advanced functionality, the template also supports the following popular tools:
-- [MathJax](https://www.mathjax.org/) for mathematical equations
-- [Mermaid](https://mermaid.js.org/) for diagraming
-- [Plotly](https://plotly.com/javascript/) for plotting
+Throughout my career, I have worked on multidisciplinary projects addressing challenges in air pollution, water quality, soil contamination, waste management, energy, and industrial sustainability. I have collaborated with researchers, engineers, regulatory professionals, and industrial partners to investigate complex problems and develop practical solutions.
 
-Getting started
-======
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this template](https://github.com/academicpages/academicpages.github.io) by clicking the "Use this template" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](https://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
+What excites me most is the opportunity to understand how things work, investigate why they fail, and develop better ways to make them work. Whether it involves developing a laboratory method, troubleshooting a reactor, analyzing complex chemical systems, or improving an industrial process, I enjoy taking ownership of technical challenges and working toward meaningful outcomes.
 
-Site-wide configuration
-------
-The main configuration file for the site is in the base directory in [_config.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_config.yml), which defines the content in the sidebars and other site-wide features. You will need to replace the default variables with ones about yourself and your site's github repository. The configuration file for the top menu is in [_data/navigation.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_data/navigation.yml). For example, if you don't have a portfolio or blog posts, you can remove those items from that navigation.yml file to remove them from the header. 
+I currently work at the **Texas Commission on Environmental Quality (TCEQ)**, where I apply my engineering and analytical background to industrial emissions evaluation, environmental compliance, and emissions quantification.
 
-Create content & metadata
-------
-For site content, there is one Markdown file for each type of content, which are stored in directories like _publications, _talks, _posts, _teaching, or _pages. For example, each talk is a Markdown file in the [_talks directory](https://github.com/academicpages/academicpages.github.io/tree/master/_talks). At the top of each Markdown file is structured data in YAML about the talk, which the theme will parse to do lots of cool stuff. The same structured data about a talk is used to generate the list of talks on the [Talks page](https://academicpages.github.io/talks), each [individual page](https://academicpages.github.io/talks/2012-03-01-talk-1) for specific talks, the talks section for the [CV page](https://academicpages.github.io/cv), and the [map of places you've given a talk](https://academicpages.github.io/talkmap.html) (if you run this [python file](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.py) or [Jupyter notebook](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb), which creates the HTML for the map based on the contents of the _talks directory).
+## Education
 
-**Markdown generator**
+- **Ph.D. in Environmental Engineering**  
+  Cornell University, Ithaca, NY | 2026
 
-The repository includes [a set of Jupyter notebooks](https://github.com/academicpages/academicpages.github.io/tree/master/markdown_generator
-) that converts a CSV containing structured data about talks or presentations into individual Markdown files that will be properly formatted for the Academic Pages template. The sample CSVs in that directory are the ones I used to create my own personal website at stuartgeiger.com. My usual workflow is that I keep a spreadsheet of my publications and talks, then run the code in these notebooks to generate the Markdown files, then commit and push them to the GitHub repository.
+- **M.S. in Environmental Engineering**  
+  Illinois Institute of Technology, Chicago, IL | 2022
 
-How to edit your site's GitHub repository
-------
-Many people use a git client to create files on their local computer and then push them to GitHub's servers. If you are not familiar with git, you can directly edit these configuration and Markdown files directly in the github.com interface. Navigate to a file (like [this one](https://github.com/academicpages/academicpages.github.io/blob/master/_talks/2012-03-01-talk-1.md) and click the pencil icon in the top right of the content preview (to the right of the "Raw | Blame | History" buttons). You can delete a file by clicking the trashcan icon to the right of the pencil icon. You can also create new files or upload files by navigating to a directory and clicking the "Create new file" or "Upload files" buttons. 
+- **B.E. in Chemical Engineering**  
+  SGGS Institute of Engineering and Technology, Nanded, India | 2015
 
-Example: editing a Markdown file for a talk
-![Editing a Markdown file for a talk](/images/editing-talk.png)
+## Research Background
 
-For more info
-------
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
+My research and professional experience span chemical engineering, environmental engineering, analytical chemistry, materials science, and industrial process development. I have worked across academic research laboratories, industrial facilities, manufacturing environments, and government organizations, addressing challenges related to air, water, soil, waste management, energy, and resource recovery.
+
+I enjoy understanding complex scientific and engineering problems, designing experiments, developing analytical methods, troubleshooting equipment, and translating experimental findings into practical engineering solutions. My experience ranges from fundamental laboratory investigations to pilot-scale technology development and industrial field applications.
+
+### Chemical and Environmental Process Engineering
+
+My research involves developing, evaluating, and optimizing chemical and environmental processes through experimental investigations, reaction engineering, mass and energy balances, thermodynamic analysis, and process modeling.
+
+At Cornell University, I developed and investigated integrated processes for carbon dioxide capture, solvent regeneration, and mineralization using industrial residues. My work involved gas-liquid-solid reaction systems, reactor operation, reaction kinetics, heat transfer, chemical speciation, and process optimization.
+
+I am particularly interested in understanding how operating conditions, material properties, and reaction mechanisms influence process performance, energy consumption, product quality, and scalability.
+
+### Analytical Chemistry and Laboratory Research
+
+A significant part of my research has involved developing experimental methodologies, establishing laboratory procedures, troubleshooting analytical instruments, and evaluating the chemical and physical properties of complex materials.
+
+I have worked with a wide range of analytical and characterization techniques, including LC-MS/MS, HPLC, gas chromatography, ICP-OES, ICP-MS, FTIR, NMR, XRD, XRF, SEM, TGA, and DSC.
+
+My experience includes sample preparation, method development, instrument calibration, quality assurance and quality control, data interpretation, and experimental reproducibility. I have also developed customized experimental approaches to investigate chemical reactions, thermal properties, contaminant behavior, and material performance.
+
+### Environmental Monitoring and Remediation
+
+At CSIR–National Environmental Engineering Research Institute (NEERI), I contributed to multidisciplinary environmental investigations involving air quality, water quality, soil contamination, industrial waste management, and pollution prevention.
+
+My work included environmental sampling, laboratory analysis, industrial site investigations, assessment of pollution sources, evaluation of existing treatment technologies, and development of recommendations to improve environmental performance.
+
+During my master's research at Illinois Institute of Technology, I investigated the fate, transport, adsorption, and remediation of per- and polyfluoroalkyl substances (PFAS) in contaminated sediments and aquatic environments. This research strengthened my understanding of environmental chemistry, contaminant interactions, separation processes, and remediation technologies.
+
+### Industrial Process Development and Scale-Up
+
+My industrial research experience includes designing experimental systems, conducting pilot-scale studies, evaluating equipment performance, and troubleshooting operational challenges under real-world conditions.
+
+At NEERI, I worked on the development and evaluation of a pilot-scale flue gas desulfurization system at a 210 MW coal-fired thermal power plant. I also investigated the utilization of industrial waste as an alternative fuel through combustion studies in a drop-tube furnace and industrial brick kilns.
+
+These projects provided hands-on experience with reactors, pumps, blowers, gas handling systems, thermal processing, process instrumentation, and solid-liquid handling systems. They also strengthened my ability to identify root causes, evaluate corrective actions, and improve process reliability and performance.
+
+### Materials Science, Electrochemistry, and Resource Recovery
+
+My collaborative research at Cornell University involves the development and characterization of functional materials, electrochemical processes, mineral dissolution, and recovery of valuable resources.
+
+I have contributed to research involving electrode materials, electrochemical dissolution of alkaline minerals, critical metal recovery, carbon mineralization, and sustainable chemical production.
+
+I am interested in understanding the relationship between material composition, surface properties, chemical reactivity, and process performance to develop efficient technologies for energy, environmental, and industrial applications.
+
+### Waste Management and Circular Economy
+
+My research includes the characterization, treatment, utilization, and valorization of industrial by-products and waste materials.
+
+I have investigated the beneficial utilization of cement kiln dust, fly ash, distillery sludge, and other industrial residues for carbon mineralization, emissions control, resource recovery, and alternative fuel applications.
+
+I am particularly interested in developing processes that reduce waste generation, recover valuable materials, minimize environmental impacts, and improve resource efficiency across industrial operations.
+
+### Data Analysis, Modeling, and Process Optimization
+
+I integrate experimental research with statistical analysis, computational modeling, and data-driven approaches to understand complex systems and support engineering decisions.
+
+My experience includes working with Python, R, Excel, Power BI, Tableau, Aspen, and environmental modeling tools for experimental data analysis, process evaluation, predictive modeling, environmental reporting, and workflow automation.
+
+At Volvo Group North America and the Texas Commission on Environmental Quality (TCEQ), I have applied engineering and analytical approaches to environmental performance evaluation, manufacturing improvement, emissions quantification, regulatory compliance, and data management.
+
+## Research and Professional Interests
+
+- Chemical Process Development and Optimization
+- Experimental Research and Technology Development
+- Analytical Chemistry and Laboratory Method Development
+- Reaction Engineering and Reactor Design
+- Process Scale-Up and Pilot Plant Operations
+- Materials Development and Characterization
+- Electrochemistry and Critical Mineral Recovery
+- Carbon Capture, Utilization, and Mineralization
+- Air Quality Monitoring and Industrial Emissions Control
+- Water and Wastewater Treatment
+- Soil, Sediment, and Groundwater Remediation
+- PFAS and Emerging Contaminants
+- Solid and Hazardous Waste Management
+- Industrial Waste Valorization and Resource Recovery
+- Thermal Processing and Combustion Engineering
+- Environmental Sustainability and Industrial Decarbonization
+- Process Modeling and Data Analytics
+- Techno-Economic and Life Cycle Assessment
+- Quality Assurance and Continuous Improvement
+
+## Professional Interests and Collaboration
+
+I am driven by opportunities to solve challenging scientific, engineering, and environmental problems. I enjoy working in multidisciplinary teams, learning new technologies, conducting hands-on experiments, and developing solutions that deliver measurable improvements.
+
+I welcome opportunities in research and development, process engineering, analytical laboratories, environmental engineering, technology commercialization, and industrial operations. I am particularly enthusiastic about contributing to organizations where I can combine scientific curiosity, experimental expertise, and engineering judgment to develop practical solutions and bring new technologies from concept to implementation.
