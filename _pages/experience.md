@@ -35,14 +35,12 @@ My responsibilities involve evaluating technical information submitted by indust
 
 #### Key Responsibilities and Contributions
 
-- Reviewed more than 90 environmental projects and applications involving industrial emissions and regulatory compliance.
+- Reviewed environmental projects and applications involving industrial emissions and regulatory compliance.
 - Evaluated nitrogen oxides (NOₓ) and highly reactive volatile organic compound (HRVOC) emissions reduction applications.
 - Reviewed emissions calculations, operating records, monitoring data, and supporting technical documentation.
 - Evaluated industrial operating conditions and emissions quantification methodologies.
 - Investigated discrepancies in environmental datasets and communicated required corrections.
-- Conducted technical and regulatory research to support environmental decision-making.
-- Prepared technical documentation supporting regulatory determinations.
-- Explored opportunities to improve environmental data processing and technical review workflows through automation and artificial intelligence.
+- Prepared technical/SOP documentation supporting regulatory determinations.
 
 #### Core Competencies
 
@@ -57,8 +55,6 @@ Environmental engineering, emissions quantification, regulatory compliance, tech
 **Ithaca, New York, USA | August 2023 – March 2026**
 
 **School of Civil and Environmental Engineering**
-
-**Research Advisor:** Prof. Greeshma Gadikota
 
 My doctoral research focused on developing integrated carbon capture and mineralization technologies for industrial decarbonization and the beneficial utilization of alkaline industrial residues.
 
@@ -76,7 +72,7 @@ My responsibilities extended across experimental system development, analytical 
 
 #### Analytical Method Development and Laboratory Operations
 
-- Conducted more than 200 experiments to develop a calorimetry method for investigating complex multiphase chemical reactions.
+- Developed a calorimetry method for investigating complex multiphase chemical reactions.
 - Developed experimental procedures for evaluating reaction enthalpy and thermal behavior using differential scanning calorimetry.
 - Investigated chemical speciation using nuclear magnetic resonance (NMR) and Fourier-transform infrared spectroscopy (FTIR).
 - Characterized solid materials and reaction products using XRD, XRF, SEM, TGA, and ICP-OES.
@@ -89,14 +85,13 @@ My responsibilities extended across experimental system development, analytical 
 - Contributed to research on critical metal recovery and carbon mineralization.
 - Investigated electrode materials using microscopic and spectroscopic characterization techniques.
 - Participated in collaborative studies involving biomass utilization, lignin extraction, and sustainable chemical production.
-- Investigated adsorption and desorption behavior of amine-functionalized solid sorbents.
 
 #### Process Economics and Sustainability
 
 - Evaluated process performance using engineering calculations and experimental data.
-- Contributed to techno-economic assessment and life cycle assessment.
+- Developed technical and economical assessment including technical feasibility, process design, cost, scalability and performance against baseline.
+- Conducted life-cycle assessment to identify global warming potential for six amine/amino acid based solvents.
 - Investigated opportunities to reduce energy consumption and improve industrial resource utilization.
-- Worked with industrial collaborators to address technical research challenges.
 
 #### Leadership and Collaboration
 
