@@ -7,14 +7,17 @@ author_profile: true
 
 [Carbon capture and process development](#process) · [Waste as fuel](#fuel) · [Environmental assessment](#field) · [Industrial emissions](#industry)
 
-## Carbon capture and process development
+## Emissions capture and process development
 {: #process }
 
 - **CO₂ capture with abundant silicate minerals · Chevron USA**  
   Studied how silicate minerals can accelerate CO₂ capture and convert carbon dioxide into solid carbonates in a Chevron-sponsored project.
 
-- **Power plant SO₂ control · Khaparkheda, Nagpur**  
-  Led scrubbing trials at up to 15,000 m³/h using fly ash slurry, calcium carbonate, and soda ash, and monitored stack emissions under changing loads and coal blends.
+- **Solid sorbent development to capture CO₂**  
+  Developed amine-impregnated solid sorbent for CO₂ adsorption and desorption at ambient temperature and pressure.
+
+- **Power plant point-source flue gas abatement system · Khaparkheda, Nagpur**  
+  Led fabrication, commission, installation, and scrubbing trials at up to 15,000 m³/h using fly ash slurry, calcium carbonate, and soda ash, and improved capture efficiency under changing loads and coal blends.
 
 - **Lime kiln emissions · Small and medium-sized plants**  
   Compared emissions across fuels and firing conditions and demonstrated pollution controls using a 15,000 m³/h pilot unit.
@@ -38,7 +41,7 @@ author_profile: true
 {: #field }
 
 - **Refinery impact assessment · Panipat Refinery and Petrochemical Complex**  
-  Helped plan the air monitoring campaign and measured fine particles, sulfur dioxide, nitrogen dioxide, hydrocarbons, and carbon monoxide at 10 locations.
+  Conducted ambient air monitoring campaign and measured fine particles, sulfur dioxide, nitrogen dioxide, hydrocarbons, and carbon monoxide at 10 locations.
 
 - **Urban conservation and tourism · Taj Mahal precinct, Agra**  
   Assessed air, noise, water, land use, ecological conditions, and socioeconomic factors for a proposed development around the heritage site.
