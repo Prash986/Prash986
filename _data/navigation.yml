@@ -21,7 +21,10 @@ main:
 
   - title: "Experience"
     url: /experience/
-
+    
+  - title: "Projects"
+    url: /projects/
+    
   - title: "Presentations"
     url: /talks/
 
