@@ -65,15 +65,13 @@ My responsibilities extended across experimental system development, analytical 
 - Designed, assembled, and operated laboratory-scale gas-liquid-solid reaction systems.
 - Investigated carbon dioxide absorption, mineralization, solvent regeneration, and chemical equilibrium.
 - Evaluated six amine and amino acid-based solvents under different operating conditions.
-- Investigated solvent concentrations ranging from 0.1 to 2 M and temperatures ranging from 25 to 90°C.
 - Evaluated the effects of gas composition, reaction temperature, mixing, and material properties on process performance.
 - Investigated multicycle solvent regeneration and material utilization.
 - Developed experimental strategies to improve carbon capture and mineralization performance.
 
 #### Analytical Method Development and Laboratory Operations
 
-- Developed a calorimetry method for investigating complex multiphase chemical reactions.
-- Developed experimental procedures for evaluating reaction enthalpy and thermal behavior using differential scanning calorimetry.
+- Developed a calorimetry method to investigate complex multiphase chemical reactions.
 - Investigated chemical speciation using nuclear magnetic resonance (NMR) and Fourier-transform infrared spectroscopy (FTIR).
 - Characterized solid materials and reaction products using XRD, XRF, SEM, TGA, and ICP-OES.
 - Troubleshot experimental instruments, gas delivery systems, reactor components, and analytical measurement challenges.
@@ -88,6 +86,7 @@ My responsibilities extended across experimental system development, analytical 
 
 #### Process Economics and Sustainability
 
+- Hands-on experience with process equipment, experiments, or technical troubleshooting.
 - Evaluated process performance using engineering calculations and experimental data.
 - Developed technical and economical assessment including technical feasibility, process design, cost, scalability and performance against baseline.
 - Conducted life-cycle assessment to identify global warming potential for six amine/amino acid based solvents.
@@ -237,7 +236,6 @@ My research investigated the effectiveness of commercially available air treatme
 - Investigated pollutant removal efficiency and chemical by-product formation.
 - Characterized volatile organic compounds, aldehydes, ozone, nitrogen oxides, and particulate matter.
 - Conducted chemical analysis using GC-MS, HPLC, and continuous monitoring instruments.
-- Evaluated changes in indoor air composition during air treatment.
 - Identified increases in oxygenated volatile organic compounds despite reductions in certain hydrocarbon concentrations.
 - Contributed to a peer-reviewed publication in *Building and Environment*.
 
@@ -269,7 +267,7 @@ Over four years, I gained extensive hands-on experience in laboratory investigat
 
 ### Pilot Plant Development and Commissioning
 
-- Supported the design, fabrication, installation, commissioning, and performance evaluation of a 20,000 m³/h flue gas treatment pilot system.
+- Led design, fabrication, installation, commissioning, and performance evaluation of a 20,000 m³/h flue gas treatment pilot system.
 - Conducted pilot-scale research at a 210 MW coal-fired thermal power plant.
 - Evaluated fly ash-based slurry for sulfur dioxide removal.
 - Investigated gas-liquid-solid interactions and chemical reaction conditions.
