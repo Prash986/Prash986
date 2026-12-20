@@ -3,6 +3,9 @@ title: "Publications"
 layout: single
 permalink: /papers/
 author_profile: true
+redirect_from:
+  - /publications/
+  - /research-publications/
 ---
 
 ## Research Publications
